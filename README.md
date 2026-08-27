@@ -7,7 +7,7 @@ A Python GUI application built with Tkinter that simulates Nondeterministic Fini
 ## Features
 
 * **Interactive Automaton Setup:** Dynamic GUI dialogs to define states, alphabet, start/final states, and transitions via Tkinter.
-* **lambda-Closure Support:** Full computation of $\lambda$-transitions (using `#` as the null symbol) across start and intermediate states.
+* **$\lambda$-Closure Support:** Full computation of $\lambda$-transitions (using `#` as the null symbol) across start and intermediate states.
 * **Graphical Tracing Tree:** Visual level-by-level tree display showing state propagation, transition symbols, and double-circle rendering for accepting/final states.
 * **Canvas Controls:** Supports horizontal/vertical scrolling and mouse wheel navigation.
 * **Textual & Visual Verification:** Simultaneous display of level-wise active state sets and final acceptance status (Accepted ✅ / Rejected ❌).
